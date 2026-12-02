@@ -377,6 +377,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Objects written over MCP carry `from` = `system.adapter.<instance>.mcp` and the user of the session, also for the CLI commands of `add_instance`, `delete_instance`, `upgrade_adapter` and `install_package` with a js-controller that supports it, so the audit log shows that a change came from MCP (`@iobroker/mcp-server` 1.10.3)
+
 ### 1.9.2 (2026-11-28)
 * (@GermanBluefox) `set_object` no longer deletes the protected settings of an instance (`protectedNative`, e.g. the login and password of cloud and iot), stores a new password (`encryptedNative`) encrypted and writes the current user and time (`@iobroker/mcp-server` 1.10.1)
 * (@GermanBluefox) Fixed: the memory grew with every new MCP session (about 0.5 MB each), because the sessions of clients that never end them were kept forever; a session is now closed after an hour without requests (`@iobroker/mcp-server` 1.10.2, #83)
