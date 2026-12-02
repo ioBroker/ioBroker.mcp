@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.9.4",
+    "version": "1.9.5",
     "news": {
+      "1.9.5": {
+        "en": "`search_adapter_repository`, `list_adapter_updates` and `upgrade_adapter` without a version work with js-controller 8, which keeps the content of the adapter repositories as files; before they found no adapter there (`@iobroker/mcp-server` 1.10.4)",
+        "de": "`search_adapter_repository`, `list_adapter_updates` und `upgrade_adapter` ohne Version funktionieren mit JS-Controller 8, das den Inhalt der Adapter-Repositorys als Dateien speichert; bevor sie dort keinen Adapter gefunden haben (`@iobroker /mcp-server` 1.10.4)",
+        "ru": "`search_adapter_repository`, `list_adapter_updates` и `upgrade_adapter` без версии работают с js-controller 8, который сохраняет содержимое репозиториев адаптеров в виде файлов; до того, как они там не нашли адаптера (`@iobroker /mcp-server` 1.10.4)",
+        "pt": "`search_adapter_repository`, `list_adapter_updates` e `upgrade_adapter` sem uma versão funcionam com o js-controller 8, que mantém o conteúdo dos repositórios como arquivos; antes não encontravam nenhum adaptador lá (`@iobroker /mcp-server` 1.10.4)",
+        "nl": "`search_adapter_repository`, `list_adapter_updates` en `upgrade_adapter` zonder versie werken met js-controller 8, die de inhoud van de adapterrepositories als bestanden bewaart; voordat ze daar geen adapter vonden (`@iobroker /mcp-server` 1.10.4)",
+        "fr": "`search_adapter_repository`, `list_adapter_updates` et `upgrade_adapter` sans version fonctionnent avec js-controller 8, qui conserve le contenu des dépôts d'adaptateurs sous forme de fichiers, avant qu'ils n'y trouvent aucun adaptateur (`@iobroker /mcp-server` 1.10.4)",
+        "it": "`search_adapter_repository`, `list_adapter_updates` e `upgrade_adapter` senza una versione funzionano con js-controller 8, che conserva il contenuto degli adapter come file; prima non vi trovavano (`@iobroker /mcp-server` 1.10.4)",
+        "es": "`search_adapter_repository`, `list_adapter_updates` y `upgrade_adapter` sin una versión funcionan con js-controller 8, que guarda el contenido de los repositorios del adaptador en forma de archivos; antes no encontraban ningún adaptador allí (`@iobroker /mcp-server` 1.10.4)",
+        "pl": "`search_adapter_repository`, `list_adapter_updates` i `upgrade_adapter` bez wersji współpracują z js-controller 8, który przechowuje zawartość repozytoriów adapterów jako pliki; zanim nie znaleźli tam adaptera (`@iobroker /mcp-server` 1.10.4)",
+        "uk": "`search_adapter_repository`, `list_adapter_updates` і `upgrade_adapter` без версії працюють з js-контролером 8, який зберігає вміст сховищ адаптера у вигляді файлів; до того, як вони не знайшли адаптера там (`@iobroker /mcp-server` 1.10.4)",
+        "zh-cn": "没有版本的 `search_adapter_repository`、`list_adapter_updates` 和 `upgrade_adapter` 适用于 js-controller 8，它将适配器存储库的内容保留为文件；在他们在那里找不到适配器之前（`@iobroker /mcp-server` 1.10.4）"
+      },
       "1.9.4": {
         "en": "Updated `@iobroker/testing` to 6.3.4: the tests failed with the js-controller 8 beta, so 1.9.3 was not published",
         "de": "@iobroker /testing auf 6.3.4 aktualisiert: JS-Controller 8 Beta schlug fehl, 1.9.3 wurde also nicht veröffentlicht",
@@ -80,19 +93,6 @@
         "pl": "Nowe narzędzie `delete_orphan_states`: usuwa stany bez obiektu znalezione przez `find_orphan_states`, ale nigdy stanu z obiektem (`@iobroker/mcp-server` 1.9.0)",
         "uk": "Новий інструмент `delete_orphan_states`: видаляє знайдені `find_orphan_states` стани без об'єкта, але ніколи не видаляє стан з об'єктом (`@iobroker/mcp-server` 1.9.0)",
         "zh-cn": "新工具 `delete_orphan_states`：删除 `find_orphan_states` 找到的没有对象的状态，但绝不会删除有对象的状态（`@iobroker/mcp-server` 1.9.0）"
-      },
-      "1.7.1": {
-        "en": "`find_orphan_states` no longer reports the upload progress of the adapters (`system.adapter.<adapter>.upload`), which js-controller writes without object on purpose (`@iobroker/mcp-server` 1.8.1)",
-        "de": "`find_orphan_states` meldet den Upload-Fortschritt der Adapter (`system.adapter.<adapter>.upload`) nicht mehr, den js-controller absichtlich ohne Objekt schreibt (`@iobroker/mcp-server` 1.8.1)",
-        "ru": "`find_orphan_states` больше не сообщает о ходе загрузки адаптеров (`system.adapter.<adapter>.upload`), который js-controller намеренно записывает без объекта (`@iobroker/mcp-server` 1.8.1)",
-        "pt": "`find_orphan_states` não informa mais o progresso do upload dos adaptadores (`system.adapter.<adapter>.upload`), que o js-controller grava sem objeto de propósito (`@iobroker/mcp-server` 1.8.1)",
-        "nl": "`find_orphan_states` meldt de uploadvoortgang van de adapters (`system.adapter.<adapter>.upload`) niet meer, die js-controller bewust zonder object schrijft (`@iobroker/mcp-server` 1.8.1)",
-        "fr": "`find_orphan_states` ne signale plus la progression du téléversement des adaptateurs (`system.adapter.<adapter>.upload`), que js-controller écrit volontairement sans objet (`@iobroker/mcp-server` 1.8.1)",
-        "it": "`find_orphan_states` non segnala più l'avanzamento del caricamento degli adattatori (`system.adapter.<adapter>.upload`), che js-controller scrive di proposito senza oggetto (`@iobroker/mcp-server` 1.8.1)",
-        "es": "`find_orphan_states` ya no informa del progreso de carga de los adaptadores (`system.adapter.<adapter>.upload`), que js-controller escribe a propósito sin objeto (`@iobroker/mcp-server` 1.8.1)",
-        "pl": "`find_orphan_states` nie zgłasza już postępu przesyłania adapterów (`system.adapter.<adapter>.upload`), który js-controller celowo zapisuje bez obiektu (`@iobroker/mcp-server` 1.8.1)",
-        "uk": "`find_orphan_states` більше не повідомляє про хід завантаження адаптерів (`system.adapter.<adapter>.upload`), який js-controller навмисно записує без об'єкта (`@iobroker/mcp-server` 1.8.1)",
-        "zh-cn": "`find_orphan_states` 不再报告适配器的上传进度（`system.adapter.<adapter>.upload`），js-controller 有意在没有对象的情况下写入它（`@iobroker/mcp-server` 1.8.1）"
       }
     },
     "titleLang": {
