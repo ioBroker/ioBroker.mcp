@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.9.2",
+    "version": "1.9.3",
     "news": {
+      "1.9.3": {
+        "en": "Objects written over MCP carry `from` = `system.adapter.<instance>.mcp` and the user of the session, also for the CLI commands of `add_instance`, `delete_instance`, `upgrade_adapter` and `install_package` with a js-controller that supports it, so the audit log shows that a change came from MCP (`@iobroker/mcp-server` 1.10.3)",
+        "de": "Über MCP geschriebene Objekte tragen `from` = `system.adapter. <instance>.mcp und der Benutzer der Sitzung, auch für die CLI-Befehle `add_instance`, `delete_instance`, `upgrade_adapter` und `install_package` mit JS-Controller, der das unterstützt, also zeigt das Auditlog, dass die Änderung von MCP kam (`@iobroker /mcp-server` 1.10.3)",
+        "ru": "Объекты, записанные через MCP, имеют значение `from` = `system.adapter. <instance>.mcp` и пользователь сеанса, а также команды CLI для команд `add_instance`, `delete_instance`, `upgrade_adapter` и `install_package` с поддерживающим их js-контроллером, поэтому журнал аудита показывает, что изменение произошло от MCP (`@iobroker /mcp-server` 1.10.3)",
+        "pt": "Objetos escritos no MCP levam `from` = `system.adapter. <instance>.mcp` e o usuário da sessão, também para os comandos CLI de `add_instance`, `delete_instance`, `upgrade_adapter` e `install_package` com suporte, então o log de auditoria mostra que a mudança veio do MCP (`@iobroker /mcp-server` 1.10.3)",
+        "nl": "Objecten die via MCP zijn geschreven, dragen `from` = `system.adapter. <instance>.mcp` en de gebruiker van de sessie, ook voor de CLI-opdrachten van `add_instance`, `delete_instance`, `upgrade_adapter` en `install_package` met een js-controller die dit ondersteunt, dus uit het auditlogboek blijkt dat een wijziging afkomstig was van MCP (`@iobroker /mcp-server` 1.10.3)",
+        "fr": "Les objets écrits sur MCP portent `from` = `system.adapter. <instance>.mcp` et l'utilisateur de la session, également pour les commandes CLI add_instance, delete_instance, upgrade_adapter et install_package avec un contrôleur JS compatible. Le journal d'audit indique qu'une modification vient de MCP (@iobroker /mcp-server 1.10.3)",
+        "it": "Gli oggetti scritti su MCP sono «from» = «system.adapter. <instance>.mcp` e l'utente della sessione, anche per i comandi CLI di `add_instance`, `delete_instance`, `upgrade_adapter` e `install_package` con un js-controller che lo supporta, quindi il log di controllo mostra che MCP (@iobroker /mcp-server `1.10.3)",
+        "es": "Los objetos escritos en MCP son `from` = `system.adapter. <instance>.mcp` y el usuario de la sesión, también para los comandos CLI de `add_instance`, `delete_instance`, `upgrade_adapter` e `install_package` con un controlador js que lo admite, por lo que el registro de auditoría muestra que un cambio proviene de MCP (`@iobroker /mcp-server` 1.10.3)",
+        "pl": "Obiekty zapisane przez MCP przenoszą `from` = `system.adapter. <instance>.mcp` i użytkownika sesji, także dla poleceń CLI `add_instance`, `delete_instance`, `upgrade_adapter` i `install_package` z kontrolerem js, który go obsługuje, więc dziennik audytu pokazuje, że zmiana pochodzi z MCP (`@iobroker /mcp-server` 1.10.3)",
+        "uk": "Об'єкти, записані через MCP, несуть `from` = `system.adapter. <instance>.mcp` та користувача сеансу, також для команд CLI `add_instance`, `delete_instance`, `upgrade_adapter` та `install_package` з js-контролером, який підтримує його, тому журнал аудиту показує, що зміни прийшли з MCP (`@iobroker /mcp-server` 1.10.3)",
+        "zh-cn": "通过 MCP 写入的对象带有 `from` = `system.adapter。<instance>.mcp 和会话的用户，还用于使用 `add_instance`、`delete_instance`、`upgrade_adapter` 和 `install_package` 等带有支持它的 js-controller 的 CLI 命令，因此审计日志显示更改来自 MCP（`@iobroker /mcp-server` 1.10.3）"
+      },
       "1.9.2": {
         "en": "`set_object` no longer deletes the protected settings of an instance (`protectedNative`, e.g. the login and password of cloud and iot), stores a new password (`encryptedNative`) encrypted and writes the current user and time (`@iobroker/mcp-server` 1.10.1)\nFixed: the memory grew with every new MCP session (about 0.5 MB each), because the sessions of clients that never end them were kept forever; a session is now closed after an hour without requests (`@iobroker/mcp-server` 1.10.2, #83)\nThe settings define their width for every screen size",
         "de": "`set_object` löscht nicht mehr die geschützten Einstellungen einer Instanz (`protectedNative`, z. B. Login und Passwort von cloud und iot), speichert ein neues Passwort (`encryptedNative`) verschlüsselt und schreibt den aktuellen Benutzer und die Uhrzeit (`@iobroker/mcp-server` 1.10.1)\nBehoben: Der Speicher wuchs mit jeder neuen MCP-Sitzung (etwa 0,5 MB pro Sitzung), weil die Sitzungen von Clients, die sie nie beenden, für immer behalten wurden; eine Sitzung wird jetzt nach einer Stunde ohne Anfragen geschlossen (`@iobroker/mcp-server` 1.10.2, #83)\nDie Einstellungen legen ihre Breite für jede Bildschirmgröße fest",
@@ -80,19 +93,6 @@
         "pl": "Bezpieczeństwo: polecenia na hoście wymagają prawa \"execute\" użytkownika, wiadomości do adapterów prawa \"sendto\", jak w admin; sesja otrzymuje tylko narzędzia, do których jej użytkownik ma uprawnienia (`@iobroker/mcp-server` 1.8.0)\nKażda zmiana wykonana przez MCP jest zapisywana w dzienniku z użytkownikiem, narzędziem i jego argumentami; `get_logs` przeszukuje komunikaty pod kątem tekstu lub wyrażenia regularnego (`@iobroker/mcp-server` 1.8.0)\n`set_state` może czekać na potwierdzenie urządzenia (`wait_ack`); nowe narzędzia `wait_for_state` i `find_orphan_states` (`@iobroker/mcp-server` 1.8.0)\n`install_package` zgłasza zakończoną instalację, nawet jeśli instancji nie udało się potem ponownie uruchomić (`@iobroker/mcp-server` 1.8.0)",
         "uk": "Безпека: для команд на хості користувачу потрібне право \"execute\", для повідомлень адаптерам — право \"sendto\", як в admin; сесії пропонуються лише ті інструменти, на які її користувач має права (`@iobroker/mcp-server` 1.8.0)\nКожна зміна через MCP записується в журнал із користувачем, інструментом і його аргументами; `get_logs` шукає в повідомленнях текст або регулярний вираз (`@iobroker/mcp-server` 1.8.0)\n`set_state` може чекати підтвердження від пристрою (`wait_ack`); нові інструменти `wait_for_state` і `find_orphan_states` (`@iobroker/mcp-server` 1.8.0)\n`install_package` повідомляє про виконане встановлення, навіть якщо екземпляри потім не вдалося перезапустити (`@iobroker/mcp-server` 1.8.0)",
         "zh-cn": "安全：主机上的命令需要用户的 \"execute\" 权限，发给适配器的消息需要 \"sendto\" 权限，与 admin 中相同；会话只会获得其用户有权使用的工具（`@iobroker/mcp-server` 1.8.0）\n通过 MCP 进行的每项更改都会连同用户、工具及其参数记录到日志中；`get_logs` 可在消息中搜索文本或正则表达式（`@iobroker/mcp-server` 1.8.0）\n`set_state` 可以等待设备的确认（`wait_ack`）；新增工具 `wait_for_state` 和 `find_orphan_states`（`@iobroker/mcp-server` 1.8.0）\n`install_package` 即使之后无法重启实例，也会报告安装已完成（`@iobroker/mcp-server` 1.8.0）"
-      },
-      "1.6.2": {
-        "en": "Fixed: `get_logs` always returned `size: null` for the log file (`@iobroker/mcp-server` 1.7.1)",
-        "de": "Behoben: `get_logs` gab für die Logdatei immer `size: null` zurück (`@iobroker/mcp-server` 1.7.1)",
-        "ru": "Исправлено: `get_logs` всегда возвращал `size: null` для файла журнала (`@iobroker/mcp-server` 1.7.1)",
-        "pt": "Corrigido: `get_logs` sempre retornava `size: null` para o arquivo de log (`@iobroker/mcp-server` 1.7.1)",
-        "nl": "Opgelost: `get_logs` gaf voor het logbestand altijd `size: null` terug (`@iobroker/mcp-server` 1.7.1)",
-        "fr": "Corrigé : `get_logs` renvoyait toujours `size: null` pour le fichier journal (`@iobroker/mcp-server` 1.7.1)",
-        "it": "Corretto: `get_logs` restituiva sempre `size: null` per il file di log (`@iobroker/mcp-server` 1.7.1)",
-        "es": "Corregido: `get_logs` siempre devolvía `size: null` para el archivo de registro (`@iobroker/mcp-server` 1.7.1)",
-        "pl": "Naprawiono: `get_logs` zawsze zwracał `size: null` dla pliku dziennika (`@iobroker/mcp-server` 1.7.1)",
-        "uk": "Виправлено: `get_logs` завжди повертав `size: null` для файлу журналу (`@iobroker/mcp-server` 1.7.1)",
-        "zh-cn": "修复：`get_logs` 对日志文件始终返回 `size: null`（`@iobroker/mcp-server` 1.7.1）"
       }
     },
     "titleLang": {

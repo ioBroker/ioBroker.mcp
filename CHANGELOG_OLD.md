@@ -1,4 +1,7 @@
 # Older changes
+## 1.8.0 (2026-10-27)
+* (@GermanBluefox) New tool `delete_orphan_states`: deletes the states without object found by `find_orphan_states`, but never a state with an object (`@iobroker/mcp-server` 1.9.0)
+
 ## 1.7.1 (2026-10-26)
 * (@GermanBluefox) `find_orphan_states` no longer reports the upload progress of the adapters (`system.adapter.<adapter>.upload`), which js-controller writes without object on purpose (`@iobroker/mcp-server` 1.8.1)
 
