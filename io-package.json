@@ -143,6 +143,7 @@
     "readme": "https://github.com/ioBroker/ioBroker.mcp/blob/main/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "utility",
     "compact": true,
     "messagebox": true,

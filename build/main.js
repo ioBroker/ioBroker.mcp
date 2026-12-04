@@ -40,6 +40,7 @@ const adapter_core_1 = require("@iobroker/adapter-core");
 const webserver_1 = require("@iobroker/webserver");
 const express_1 = __importDefault(require("express"));
 const mcp_server_1 = __importStar(require("@iobroker/mcp-server"));
+const usedResources_1 = require("./lib/usedResources");
 class Mcp extends adapter_core_1.Adapter {
     webServer;
     /** Pending self-terminate timer used when running embedded in a web instance. */
@@ -138,6 +139,8 @@ class Mcp extends adapter_core_1.Adapter {
                 }
                 serverPort = port;
                 this.webServer.server.listen(port, !this.config.bind || this.config.bind === '0.0.0.0' ? undefined : this.config.bind || undefined, async () => {
+                    // Only in standalone mode: as a web extension the port belongs to the web instance
+                    void (0, usedResources_1.registerUsedResource)(this, 'tcpPort', this.config.bind ? { port, bind: this.config.bind } : { port });
                     await this.setStateAsync('info.connection', true, true);
                     this.log.info(`http${this.config.secure ? 's' : ''} server listening on port ${port}`);
                     serverListening = true;
