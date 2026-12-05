@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.9.6",
+    "version": "1.10.0",
     "news": {
+      "1.10.0": {
+        "en": "States `info.sessions`, `info.lastRequest` and `info.clients` show open sessions and the last access (`@iobroker/mcp-server` 1.11.0)",
+        "de": "Status `info.sessions`, `info.lastRequest` und `info.clients` zeigen offene Sessions und den letzten Zugriff (`@iobroker /mcp-server` 1.11.0)",
+        "ru": "Состояния `info.sessions`, `info.lastRequest` и `info.clients` показывают открытые сеансы и последний доступ (`@iobroker /mcp-server` 1.11.0)",
+        "pt": "Os estados `info.sessions`, `lastRequest` e `info.clients` mostram sessões abertas e o último acesso (`@iobroker /mcp-server` 1.11.0)",
+        "nl": "De statussen `info.sessions`, `Info.lastRequest` en `info.clients` tonen open sessies en de laatste toegang (`@iobroker /mcp-server` 1.11.0)",
+        "fr": "Les états « info.sessions », « info.lastRequest » et « info.clients » indiquent les sessions ouvertes et le dernier accès (@iobroker /mcp-server 1.11.0)",
+        "it": "Gli stati info.sessions, info.lastRequest e info.clients mostrano le sessioni aperte e l'ultimo accesso (@iobroker /mcp-server 1.11.0)",
+        "es": "Los estados «info.sessions», «info.lastRequest» e «info.clients» muestran las sesiones abiertas y el último acceso (`@iobroker /mcp-server` 1.11.0)",
+        "pl": "Stany `info.sessions`, `info.lastRequest` i `info.clients` pokazują otwarte sesje i ostatni dostęp (`@iobroker /mcp-server` 1.11.0)",
+        "uk": "Стани `info.sessions`, `Info.LastRequest` та `info.clients` показують відкриті сеанси та останній доступ (`@iobroker /mcp-server` 1.11.0)",
+        "zh-cn": "状态 “info.sessions”、“info.LastRequest” 和 “info.clients” 显示打开的会话和最后一次访问时间（`@iobroker /mcp-server` 1.11.0）"
+      },
       "1.9.6": {
         "en": "The used port is reported to js-controller 8, which warns when a port is used twice. As a web extension the adapter uses the port of the web instance, so then nothing is reported",
         "de": "JS-Controller 8 meldet den benutzten Port, der warnt, wenn er zweimal benutzt wird. Als Web-Extension nutzt der Adapter den Port der Web-Instance, also wird nichts gemeldet",
@@ -80,19 +93,6 @@
         "pl": "`get_script` zwraca długi kod źródłowy w częściach (`offset`, `length`), jak `read_file` (`@iobroker/mcp-server` 1.10.0)\n`get_object` zwraca obiekt zbyt duży na jedną odpowiedź w częściach base64 (`offset`, `length`), sprawdzanych sumą SHA-256 (`sha256`), dla klientów, którzy nie otrzymują linków do pobrania (`@iobroker/mcp-server` 1.10.0)\n`list_devices`: nazwa (`smartName` bez `smartType`) na jednym stanie wykrytego urządzenia nazywa to urządzenie zamiast wydzielać stan jako osobne urządzenie, a pomieszczenie lub funkcja ukryta przed inteligentnym domem (`smartName: false`) pozostaje pomieszczeniem lub funkcją swoich urządzeń (`@iobroker/mcp-server` 1.9.2)\nZakładka Uprawnienia pokazuje wskazówkę, że po zmianie uprawnień klient MCP musi ponownie wczytać narzędzia",
         "uk": "`get_script` повертає довгий вихідний код частинами (`offset`, `length`), як `read_file` (`@iobroker/mcp-server` 1.10.0)\n`get_object` повертає об'єкт, завеликий для однієї відповіді, частинами в base64 (`offset`, `length`) з перевіркою SHA-256 (`sha256`), для клієнтів, які не отримують посилань для завантаження (`@iobroker/mcp-server` 1.10.0)\n`list_devices`: ім'я (`smartName` без `smartType`) на одному стані виявленого пристрою називає цей пристрій, а не виділяє стан в окремий пристрій, а кімната чи функція, прихована від розумного дому (`smartName: false`), залишається кімнатою чи функцією своїх пристроїв (`@iobroker/mcp-server` 1.9.2)\nНа вкладці «Дозволи» показується підказка, що після зміни дозволів MCP-клієнт має заново завантажити інструменти",
         "zh-cn": "`get_script` 分段返回较长的源代码（`offset`、`length`），与 `read_file` 相同 (`@iobroker/mcp-server` 1.10.0)\n对于无法获得下载链接的客户端，`get_object` 以 base64 分段（`offset`、`length`）返回单次响应放不下的大对象，并用 SHA-256（`sha256`）校验 (`@iobroker/mcp-server` 1.10.0)\n`list_devices`：已识别设备的某个状态上的名称（`smartName` 但无 `smartType`）用于命名该设备，而不再把该状态拆分为单独的设备；对智能家居隐藏的房间或功能（`smartName: false`）仍是其设备的房间或功能 (`@iobroker/mcp-server` 1.9.2)\n权限选项卡显示提示：更改权限后，MCP 客户端需要重新加载工具"
-      },
-      "1.8.1": {
-        "en": "Fixed: js-controller usually killed the instance with SIGKILL when stopping it, because the adapter never closed its server and the connections of the MCP clients",
-        "de": "Behoben: js-controller hat die Instanz beim Stoppen meist mit SIGKILL beendet, weil der Adapter seinen Server und die Verbindungen der MCP-Clients nie geschlossen hat",
-        "ru": "Исправлено: js-controller при остановке обычно завершал экземпляр через SIGKILL, потому что адаптер никогда не закрывал свой сервер и соединения клиентов MCP",
-        "pt": "Corrigido: o js-controller geralmente matava a instância com SIGKILL ao pará-la, porque o adaptador nunca fechava seu servidor e as conexões dos clientes MCP",
-        "nl": "Opgelost: js-controller beëindigde de instantie bij het stoppen meestal met SIGKILL, omdat de adapter zijn server en de verbindingen van de MCP-clients nooit sloot",
-        "fr": "Corrigé : js-controller tuait généralement l'instance avec SIGKILL lors de son arrêt, car l'adaptateur ne fermait jamais son serveur ni les connexions des clients MCP",
-        "it": "Risolto: js-controller di solito terminava l'istanza con SIGKILL durante l'arresto, perché l'adattatore non chiudeva mai il suo server e le connessioni dei client MCP",
-        "es": "Corregido: js-controller solía terminar la instancia con SIGKILL al detenerla, porque el adaptador nunca cerraba su servidor ni las conexiones de los clientes MCP",
-        "pl": "Naprawiono: js-controller zwykle zabijał instancję sygnałem SIGKILL podczas zatrzymywania, ponieważ adapter nigdy nie zamykał swojego serwera ani połączeń klientów MCP",
-        "uk": "Виправлено: js-controller під час зупинки зазвичай примусово завершував екземпляр через SIGKILL, оскільки адаптер ніколи не закривав свій сервер і з'єднання клієнтів MCP",
-        "zh-cn": "修复：js-controller 在停止实例时通常会用 SIGKILL 强制结束它，因为适配器从未关闭其服务器和 MCP 客户端的连接"
       }
     },
     "titleLang": {
