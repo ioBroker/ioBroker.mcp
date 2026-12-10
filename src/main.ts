@@ -4,7 +4,6 @@ import express, { type Express } from 'express';
 import type { Server as HttpServer } from 'node:http';
 import type { Server as HttpsServer } from 'node:https';
 import McpServer, { createInProcessMcp, type McpConfig } from '@iobroker/mcp-server';
-import { registerUsedResource } from './lib/usedResources';
 
 type Server = HttpServer | HttpsServer;
 
@@ -129,12 +128,8 @@ class Mcp extends Adapter {
                         port,
                         !this.config.bind || this.config.bind === '0.0.0.0' ? undefined : this.config.bind || undefined,
                         async () => {
-                            // Only in standalone mode: as a web extension the port belongs to the web instance
-                            void registerUsedResource(
-                                this,
-                                'tcpPort',
-                                this.config.bind ? { port, bind: this.config.bind } : { port },
-                            );
+                            // The port is reported to js-controller by @iobroker/webserver itself (it listens on
+                            // the server and frees the port on close); reporting it here too listed it twice
                             await this.setStateAsync('info.connection', true, true);
                             this.log.info(`http${this.config.secure ? 's' : ''} server listening on port ${port}`);
                             serverListening = true;

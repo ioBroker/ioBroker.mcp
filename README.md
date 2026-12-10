@@ -377,6 +377,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Fixed: the port was listed twice in the used resources of the host (`@iobroker/webserver` reports it already)
+
 ### 1.10.0 (2026-12-05)
 * (@GermanBluefox) States `info.sessions`, `info.lastRequest` and `info.clients` show open sessions and the last access (`@iobroker/mcp-server` 1.11.0)
 
