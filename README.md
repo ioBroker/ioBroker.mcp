@@ -377,6 +377,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) For the Claude connector directory: every tool also has its title in `annotations.title`, state values declare their types, and the file tools link the documentation of the file storage (`@iobroker/mcp-server` 1.11.1)
+
 ### 1.10.1 (2026-12-10)
 * (@GermanBluefox) Fixed: the port was listed twice in the used resources of the host (`@iobroker/webserver` reports it already)
 
