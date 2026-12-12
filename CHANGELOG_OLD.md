@@ -1,4 +1,7 @@
 # Older changes
+## 1.9.4 (2026-12-02)
+* (@GermanBluefox) Updated `@iobroker/testing` to 6.3.4: the tests failed with the js-controller 8 beta, so 1.9.3 was not published
+
 ## 1.9.3 (2026-12-02)
 * (@GermanBluefox) Objects written over MCP carry `from` = `system.adapter.<instance>.mcp` and the user of the session, also for the CLI commands of `add_instance`, `delete_instance`, `upgrade_adapter` and `install_package` with a js-controller that supports it, so the audit log shows that a change came from MCP (`@iobroker/mcp-server` 1.10.3)
 

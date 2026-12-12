@@ -377,7 +377,7 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.10.2 (2026-12-12)
 * (@GermanBluefox) For the Claude connector directory: every tool also has its title in `annotations.title`, state values declare their types, and the file tools link the documentation of the file storage (`@iobroker/mcp-server` 1.11.1)
 
 ### 1.10.1 (2026-12-10)
@@ -391,9 +391,6 @@ tools rather than as subscribable resources.)
 
 ### 1.9.5 (2026-12-02)
 * (@GermanBluefox) `search_adapter_repository`, `list_adapter_updates` and `upgrade_adapter` without a version work with js-controller 8, which keeps the content of the adapter repositories as files; before they found no adapter there (`@iobroker/mcp-server` 1.10.4)
-
-### 1.9.4 (2026-12-02)
-* (@GermanBluefox) Updated `@iobroker/testing` to 6.3.4: the tests failed with the js-controller 8 beta, so 1.9.3 was not published
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
