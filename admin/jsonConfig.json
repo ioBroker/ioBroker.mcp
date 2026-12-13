@@ -363,6 +363,31 @@
                 }
             }
         },
+        "_notes": {
+            "type": "panel",
+            "label": "Installation notes",
+            "items": {
+                "_notesInfo": {
+                    "type": "infoBox",
+                    "boxType": "info",
+                    "newLine": true,
+                    "sm": 12,
+                    "text": "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets."
+                },
+                "installationNotes": {
+                    "type": "text",
+                    "newLine": true,
+                    "xs": 12,
+                    "sm": 12,
+                    "label": "Notes about this installation",
+                    "default": "",
+                    "minRows": 6,
+                    "maxRows": 20,
+                    "maxLength": 2000,
+                    "help": "Up to 2000 characters. Empty: nothing is offered."
+                }
+            }
+        },
         "_ssl": {
             "type": "panel",
             "label": "SSL/TLS Configuration",

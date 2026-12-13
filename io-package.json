@@ -185,7 +185,8 @@
     "allowScriptChange": false,
     "sendToAllowlist": "",
     "confirmDangerous": true,
-    "transferLinks": true
+    "transferLinks": true,
+    "installationNotes": ""
   },
   "objects": [],
   "instanceObjects": [

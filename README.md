@@ -145,6 +145,13 @@ Every call of a changing tool is logged at info level with the user, the tool an
 the same details. Long values are shortened; file contents, script code and `send_to` payloads are replaced by
 their size.
 
+### Installation notes
+Free text for AI assistants about your installation (up to 2000 characters), e.g. naming conventions, which adapter is
+the source of truth for what, rooms or devices with a special meaning, or what must not be touched. MCP clients offer
+it as the prompt `installation_notes` and the resource `iobnotes://installation`; you decide in the client whether to
+add it to a chat. Every user who can connect to the MCP server can read it, so do not put passwords or other secrets
+there. Empty: nothing is offered.
+
 ### SSL/TLS Configuration
 - **Enable HTTPS**: Enable HTTPS/SSL for secure connections
 - **Public Certificate**: Path to the public certificate file
@@ -389,6 +396,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) New tab "Installation notes": notes about the installation that MCP clients get as the prompt `installation_notes` and the resource `iobnotes://installation` (needs `@iobroker/mcp-server` with ioBroker/mcp-package#37)
+
 ### 1.10.3 (2026-12-13)
 * (@GermanBluefox) Tool descriptions only describe the tools: no instructions to the model and no curl commands, as the Claude connector directory requires (`@iobroker/mcp-server` 1.11.2)
 
