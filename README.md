@@ -377,7 +377,7 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.10.3 (2026-12-13)
 * (@GermanBluefox) Tool descriptions only describe the tools: no instructions to the model and no curl commands, as the Claude connector directory requires (`@iobroker/mcp-server` 1.11.2)
 
 ### 1.10.2 (2026-12-12)
@@ -391,9 +391,6 @@ tools rather than as subscribable resources.)
 
 ### 1.9.6 (2026-12-04)
 * (@GermanBluefox) The used port is reported to js-controller 8, which warns when a port is used twice. As a web extension the adapter uses the port of the web instance, so then nothing is reported
-
-### 1.9.5 (2026-12-02)
-* (@GermanBluefox) `search_adapter_repository`, `list_adapter_updates` and `upgrade_adapter` without a version work with js-controller 8, which keeps the content of the adapter repositories as files; before they found no adapter there (`@iobroker/mcp-server` 1.10.4)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

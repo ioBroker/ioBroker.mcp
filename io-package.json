@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.10.2",
+    "version": "1.10.3",
     "news": {
+      "1.10.3": {
+        "en": "Tool descriptions only describe the tools: no instructions to the model and no curl commands, as the Claude connector directory requires (`@iobroker/mcp-server` 1.11.2)",
+        "de": "Toolbeschreibungen beschreiben nur die Tools: keine Anweisungen zum Model und keine Curl-Befehle, wie es der Claude Connector verlangt (`@iobroker /mcp-server` 1.11.2)",
+        "ru": "В описаниях инструментов описываются только инструменты: никаких инструкций к модели и команд curl, как того требует каталог коннектора Claude (`@iobroker /mcp-server` 1.11.2)",
+        "pt": "As descrições só descrevem as ferramentas: sem instruções para o modelo e sem comandos curl, como exige o diretório do conector Claude (`@iobroker /mcp-server` 1.11.2)",
+        "nl": "De beschrijvingen van de tools beschrijven alleen de tools: geen instructies voor het model en geen curl-opdrachten, zoals de Claude-connectordirectory vereist (`@iobroker /mcp-server` 1.11.2)",
+        "fr": "Les descriptions des outils ne font que décrire les outils : pas d'instructions pour le modèle ni de commandes curl, comme l'exige le répertoire Claude Connector (`@iobroker /mcp-server` 1.11.2)",
+        "it": "Le descrizioni degli strumenti descrivono solo gli strumenti: niente istruzioni per il modello e niente comandi curl, come richiede Claude (`@iobroker /mcp-server` 1.11.2)",
+        "es": "Las descripciones de las herramientas solo describen las herramientas: sin instrucciones para el modelo ni comandos curl, como exige el directorio de conectores Claude (`@iobroker /mcp-server` 1.11.2)",
+        "pl": "Opisy narzędzi opisują tylko narzędzia: brak instrukcji do modelu i brak poleceń curl, jak wymaga katalog łącznika Claude (`@iobroker /mcp-server` 1.11.2)",
+        "uk": "Описи інструментів описують лише інструменти: немає інструкцій до моделі та немає команд curl, як вимагає каталог роз'єму Claude (`@iobroker /mcp-server` 1.11.2)",
+        "zh-cn": "工具描述仅描述了工具：没有模型指令，也没有 curl 命令，正如 Claude 连接器目录所要求的那样（`@iobroker /mcp-server` 1.11.2）"
+      },
       "1.10.2": {
         "en": "For the Claude connector directory: every tool also has its title in `annotations.title`, state values declare their types, and the file tools link the documentation of the file storage (`@iobroker/mcp-server` 1.11.1)",
         "de": "Für das Connector-Verzeichnis von Claude: Jedes Tool hat seinen Titel auch in `annotations.title`, State-Werte geben ihren Typ an, und die Datei-Tools verweisen auf die Dokumentation des Dateispeichers (`@iobroker/mcp-server` 1.11.1)",
@@ -80,19 +93,6 @@
         "pl": "Zaktualizowano `@iobroker/testing` do 6.3.4: testy nie powiodły się w wersji beta js-controller 8, więc 1.9.3 nie została opublikowana",
         "uk": "Оновлено `@iobroker/testing` до 6.3.4: тести провалилися з бета-версією js-контролера 8, тому 1.9.3 не було опубліковано",
         "zh-cn": "将 `@iobroker/testing` 更新到 6.3.4：js-controller 8 测试版测试失败，因此 1.9.3 未发布"
-      },
-      "1.9.3": {
-        "en": "Objects written over MCP carry `from` = `system.adapter.<instance>.mcp` and the user of the session, also for the CLI commands of `add_instance`, `delete_instance`, `upgrade_adapter` and `install_package` with a js-controller that supports it, so the audit log shows that a change came from MCP (`@iobroker/mcp-server` 1.10.3)",
-        "de": "Über MCP geschriebene Objekte tragen `from` = `system.adapter. <instance>.mcp und der Benutzer der Sitzung, auch für die CLI-Befehle `add_instance`, `delete_instance`, `upgrade_adapter` und `install_package` mit JS-Controller, der das unterstützt, also zeigt das Auditlog, dass die Änderung von MCP kam (`@iobroker/mcp-server` 1.10.3)",
-        "ru": "Объекты, записанные через MCP, имеют значение `from` = `system.adapter. <instance>.mcp` и пользователь сеанса, а также команды CLI для команд `add_instance`, `delete_instance`, `upgrade_adapter` и `install_package` с поддерживающим их js-контроллером, поэтому журнал аудита показывает, что изменение произошло от MCP (`@iobroker/mcp-server` 1.10.3)",
-        "pt": "Objetos escritos no MCP levam `from` = `system.adapter. <instance>.mcp` e o usuário da sessão, também para os comandos CLI de `add_instance`, `delete_instance`, `upgrade_adapter` e `install_package` com suporte, então o log de auditoria mostra que a mudança veio do MCP (`@iobroker/mcp-server` 1.10.3)",
-        "nl": "Objecten die via MCP zijn geschreven, dragen `from` = `system.adapter. <instance>.mcp` en de gebruiker van de sessie, ook voor de CLI-opdrachten van `add_instance`, `delete_instance`, `upgrade_adapter` en `install_package` met een js-controller die dit ondersteunt, dus uit het auditlogboek blijkt dat een wijziging afkomstig was van MCP (`@iobroker/mcp-server` 1.10.3)",
-        "fr": "Les objets écrits sur MCP portent `from` = `system.adapter. <instance>.mcp` et l'utilisateur de la session, également pour les commandes CLI add_instance, delete_instance, upgrade_adapter et install_package avec un contrôleur JS compatible. Le journal d'audit indique qu'une modification vient de MCP (`@iobroker/mcp-server` 1.10.3)",
-        "it": "Gli oggetti scritti su MCP sono «from» = «system.adapter. <instance>.mcp` e l'utente della sessione, anche per i comandi CLI di `add_instance`, `delete_instance`, `upgrade_adapter` e `install_package` con un js-controller che lo supporta, quindi il log di controllo mostra che MCP (`@iobroker/mcp-server` `1.10.3)",
-        "es": "Los objetos escritos en MCP son `from` = `system.adapter. <instance>.mcp` y el usuario de la sesión, también para los comandos CLI de `add_instance`, `delete_instance`, `upgrade_adapter` e `install_package` con un controlador js que lo admite, por lo que el registro de auditoría muestra que un cambio proviene de MCP (`@iobroker/mcp-server` 1.10.3)",
-        "pl": "Obiekty zapisane przez MCP przenoszą `from` = `system.adapter. <instance>.mcp` i użytkownika sesji, także dla poleceń CLI `add_instance`, `delete_instance`, `upgrade_adapter` i `install_package` z kontrolerem js, który go obsługuje, więc dziennik audytu pokazuje, że zmiana pochodzi z MCP (`@iobroker/mcp-server` 1.10.3)",
-        "uk": "Об'єкти, записані через MCP, несуть `from` = `system.adapter. <instance>.mcp` та користувача сеансу, також для команд CLI `add_instance`, `delete_instance`, `upgrade_adapter` та `install_package` з js-контролером, який підтримує його, тому журнал аудиту показує, що зміни прийшли з MCP (`@iobroker/mcp-server` 1.10.3)",
-        "zh-cn": "通过 MCP 写入的对象带有 `from` = `system.adapter。<instance>.mcp 和会话的用户，还用于使用 `add_instance`、`delete_instance`、`upgrade_adapter` 和 `install_package` 等带有支持它的 js-controller 的 CLI 命令，因此审计日志显示更改来自 MCP（`@iobroker/mcp-server` 1.10.3）"
       }
     },
     "titleLang": {
