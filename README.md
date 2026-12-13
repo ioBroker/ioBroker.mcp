@@ -153,8 +153,9 @@ their size.
 
 ## Connecting ChatGPT and Claude
 
-There is no official ioBroker app in the connector directories of Claude and ChatGPT yet. Until then, add ioBroker
-as a **custom connector**. There are two ways to reach your installation:
+In Claude, ioBroker is listed in the [connectors directory](https://claude.ai/directory/iobroker) and connects via
+ioBroker Remote (A). ChatGPT has no official ioBroker app yet: there, in Claude Code and for a direct connection (B),
+add ioBroker as a **custom connector**. There are two ways to reach your installation:
 
 |              | A: via ioBroker Remote (recommended)                                     | B: directly to your server                               |
 |--------------|--------------------------------------------------------------------------|----------------------------------------------------------|
@@ -171,7 +172,8 @@ as a **custom connector**. There are two ways to reach your installation:
    not have to be reachable from the internet.
 2. In the settings of **ioBroker.iot** (logged in with your ioBroker.pro account) enable **Allow remote access** and
    select this instance as **MCP instance**. Save.
-3. Add the connector in Claude or ChatGPT (see below) with the URL `https://mcp.iobroker.in/mcp`.
+3. Add ioBroker in Claude from the directory, or as a custom connector with the URL `https://mcp.iobroker.in/mcp`
+   (see below).
 4. A login page "Connect to ioBroker" opens: enter the e-mail and password of your ioBroker.pro account and click
    **Sign in and allow**. Only allow the connection if you have just set it up yourself.
 
@@ -195,7 +197,17 @@ Good to know:
 
 ### Claude (claude.ai, Claude Desktop)
 
-Custom connectors are available on all plans, the Free plan is limited to one custom connector.
+**From the directory** (via ioBroker Remote):
+
+1. Open the [ioBroker listing](https://claude.ai/directory/iobroker), or search for **ioBroker** under
+   **Customize → Connectors**, and click **Connect**.
+2. Log in with your ioBroker.pro account (see A, step 4).
+3. In a chat, click **+** (lower left) → **Connectors** and enable **ioBroker**.
+
+Team and Enterprise: an owner may have to allow the connector under **Organization settings → Connectors** first.
+
+**As a custom connector** (direct connection B): custom connectors are available on all plans, the Free plan is
+limited to one custom connector.
 
 1. Open **Customize → Connectors**, click **+** and select **Add custom connector**.
 2. Enter a name (e.g. `ioBroker`) and the server URL. The **Advanced settings** (OAuth client ID and secret) stay
