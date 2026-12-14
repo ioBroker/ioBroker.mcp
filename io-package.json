@@ -186,7 +186,9 @@
     "sendToAllowlist": "",
     "confirmDangerous": true,
     "transferLinks": true,
-    "installationNotes": ""
+    "installationNotes": "",
+    "readOnly": false,
+    "tools": {}
   },
   "objects": [],
   "instanceObjects": [

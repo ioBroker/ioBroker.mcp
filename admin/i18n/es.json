@@ -68,5 +68,14 @@
   "Installation notes": "Notas de la instalación",
   "Notes about this installation": "Notas sobre esta instalación",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Notas para asistentes de IA sobre esta instalación, p. ej. convenciones de nombres, habitaciones o dispositivos con un significado especial o lo que no se debe tocar. Los clientes MCP las ofrecen como el prompt \"installation_notes\" y el recurso iobnotes://installation; el usuario decide si las añade a un chat. Cualquier usuario que pueda conectarse al servidor MCP puede leerlas: sin contraseñas ni otros secretos.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Hasta 2000 caracteres. Vacío: no se ofrece nada."
+  "Up to 2000 characters. Empty: nothing is offered.": "Hasta 2000 caracteres. Vacío: no se ofrece nada.",
+  "Only reading tools": "Solo herramientas de lectura",
+  "Tools": "Herramientas",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Desactivar herramientas individuales: una herramienta sin marcar no se ofrece. En gris: desactivada de todos modos por una opción de la pestaña Permisos o por \"Solo herramientas de lectura\". Tras un cambio, vuelva a cargar las herramientas en su cliente MCP.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Ofrecer solo las herramientas que leen, independientemente de lo que permitan las opciones de la pestaña Permisos.",
+  "Scripts": "Scripts",
+  "Instances and adapters": "Instancias y adaptadores",
+  "Files": "Archivos",
+  "Rooms, functions and devices": "Habitaciones, funciones y dispositivos",
+  "System and logs": "Sistema y registro"
 }

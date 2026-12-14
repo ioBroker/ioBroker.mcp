@@ -68,5 +68,14 @@
   "Installation notes": "Нотатки про встановлення",
   "Notes about this installation": "Нотатки про це встановлення",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Нотатки для ШІ-асистентів про це встановлення, наприклад правила іменування, кімнати чи пристрої з особливим значенням або те, чого не можна змінювати. MCP-клієнти пропонують їх як промпт «installation_notes» і ресурс iobnotes://installation; користувач сам вирішує, чи додати їх до чату. Їх може прочитати кожен користувач, який може підключитися до MCP-сервера: без паролів та інших секретів.",
-  "Up to 2000 characters. Empty: nothing is offered.": "До 2000 символів. Порожньо: нічого не пропонується."
+  "Up to 2000 characters. Empty: nothing is offered.": "До 2000 символів. Порожньо: нічого не пропонується.",
+  "Only reading tools": "Лише інструменти для читання",
+  "Tools": "Інструменти",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Вимкнення окремих інструментів: інструмент без позначки не пропонується. Сірим: вимкнено в будь-якому разі параметром на вкладці «Дозволи» або параметром «Лише інструменти для читання». Після зміни перезавантажте інструменти в MCP-клієнті.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Пропонувати лише інструменти, які читають, незалежно від того, що дозволяють параметри на вкладці «Дозволи».",
+  "Scripts": "Скрипти",
+  "Instances and adapters": "Екземпляри та адаптери",
+  "Files": "Файли",
+  "Rooms, functions and devices": "Кімнати, функції та пристрої",
+  "System and logs": "Система та журнал"
 }

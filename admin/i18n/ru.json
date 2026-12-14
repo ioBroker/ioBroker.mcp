@@ -68,5 +68,14 @@
   "Installation notes": "Заметки об установке",
   "Notes about this installation": "Заметки об этой установке",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Заметки для ИИ-ассистентов об этой установке, например соглашения об именах, комнаты или устройства с особым значением или то, что нельзя трогать. MCP-клиенты предлагают их как промпт «installation_notes» и ресурс iobnotes://installation; пользователь сам решает, добавить ли их в чат. Их может прочитать любой пользователь, который может подключиться к MCP-серверу: не указывайте пароли и другие секреты.",
-  "Up to 2000 characters. Empty: nothing is offered.": "До 2000 символов. Пусто: ничего не предлагается."
+  "Up to 2000 characters. Empty: nothing is offered.": "До 2000 символов. Пусто: ничего не предлагается.",
+  "Only reading tools": "Только читающие инструменты",
+  "Tools": "Инструменты",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Отключение отдельных инструментов: инструмент без галочки не предлагается. Серым: отключён в любом случае параметром на вкладке «Разрешения» или параметром «Только читающие инструменты». После изменения перезагрузите инструменты в MCP-клиенте.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Предлагать только инструменты, которые читают, независимо от того, что разрешают параметры на вкладке «Разрешения».",
+  "Scripts": "Скрипты",
+  "Instances and adapters": "Экземпляры и адаптеры",
+  "Files": "Файлы",
+  "Rooms, functions and devices": "Комнаты, функции и устройства",
+  "System and logs": "Система и журнал"
 }

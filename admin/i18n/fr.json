@@ -68,5 +68,14 @@
   "Installation notes": "Notes sur l'installation",
   "Notes about this installation": "Notes sur cette installation",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Notes pour les assistants IA sur cette installation, par exemple les conventions de nommage, les pièces ou appareils ayant une signification particulière ou ce qui ne doit pas être modifié. Les clients MCP les proposent comme prompt « installation_notes » et comme ressource iobnotes://installation ; l'utilisateur décide de les ajouter à une conversation. Tout utilisateur pouvant se connecter au serveur MCP peut les lire : pas de mots de passe ni d'autres secrets.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Jusqu'à 2000 caractères. Vide : rien n'est proposé."
+  "Up to 2000 characters. Empty: nothing is offered.": "Jusqu'à 2000 caractères. Vide : rien n'est proposé.",
+  "Only reading tools": "Outils de lecture uniquement",
+  "Tools": "Outils",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Désactiver des outils : un outil non coché n'est pas proposé. Grisé : désactivé de toute façon par une option de l'onglet Autorisations ou par « Outils de lecture uniquement ». Après une modification, rechargez les outils dans votre client MCP.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Ne proposer que les outils qui lisent, quoi que permettent les options de l'onglet Autorisations.",
+  "Scripts": "Scripts",
+  "Instances and adapters": "Instances et adaptateurs",
+  "Files": "Fichiers",
+  "Rooms, functions and devices": "Pièces, fonctions et appareils",
+  "System and logs": "Système et journal"
 }

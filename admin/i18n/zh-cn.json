@@ -68,5 +68,14 @@
   "Installation notes": "安装说明",
   "Notes about this installation": "关于此安装的说明",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "给 AI 助手的关于此安装的说明，例如命名约定、具有特殊含义的房间或设备，或不得更改的内容。MCP 客户端将其作为提示 \"installation_notes\" 和资源 iobnotes://installation 提供；由用户决定是否将其添加到对话中。所有能够连接到 MCP 服务器的用户都可以读取：请勿填写密码或其他机密。",
-  "Up to 2000 characters. Empty: nothing is offered.": "最多 2000 个字符。为空：不提供任何内容。"
+  "Up to 2000 characters. Empty: nothing is offered.": "最多 2000 个字符。为空：不提供任何内容。",
+  "Only reading tools": "仅读取工具",
+  "Tools": "工具",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "关闭单个工具：未勾选的工具不会被提供。灰色：已被“权限”选项卡中的选项或“仅读取工具”关闭。更改后，请在 MCP 客户端中重新加载工具。",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "只提供读取的工具，无论“权限”选项卡中的选项允许什么。",
+  "Scripts": "脚本",
+  "Instances and adapters": "实例和适配器",
+  "Files": "文件",
+  "Rooms, functions and devices": "房间、功能和设备",
+  "System and logs": "系统和日志"
 }
