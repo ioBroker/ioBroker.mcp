@@ -68,5 +68,14 @@
   "Installation notes": "Uwagi o instalacji",
   "Notes about this installation": "Uwagi o tej instalacji",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Uwagi dla asystentów AI o tej instalacji, np. konwencje nazewnictwa, pomieszczenia lub urządzenia o szczególnym znaczeniu albo to, czego nie wolno zmieniać. Klienci MCP oferują je jako prompt „installation_notes” i zasób iobnotes://installation; użytkownik decyduje, czy doda je do czatu. Każdy użytkownik, który może połączyć się z serwerem MCP, może je przeczytać: bez haseł i innych sekretów.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Do 2000 znaków. Puste: nic nie jest oferowane."
+  "Up to 2000 characters. Empty: nothing is offered.": "Do 2000 znaków. Puste: nic nie jest oferowane.",
+  "Only reading tools": "Tylko narzędzia do odczytu",
+  "Tools": "Narzędzia",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Wyłączanie pojedynczych narzędzi: narzędzie bez zaznaczenia nie jest oferowane. Wyszarzone: i tak wyłączone przez opcję na karcie Uprawnienia lub przez „Tylko narzędzia do odczytu”. Po zmianie przeładuj narzędzia w kliencie MCP.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Oferuj tylko narzędzia, które odczytują, niezależnie od tego, na co pozwalają opcje na karcie Uprawnienia.",
+  "Scripts": "Skrypty",
+  "Instances and adapters": "Instancje i adaptery",
+  "Files": "Pliki",
+  "Rooms, functions and devices": "Pomieszczenia, funkcje i urządzenia",
+  "System and logs": "System i dziennik"
 }

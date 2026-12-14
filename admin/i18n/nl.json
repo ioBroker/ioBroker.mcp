@@ -68,5 +68,14 @@
   "Installation notes": "Installatienotities",
   "Notes about this installation": "Notities over deze installatie",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Notities voor AI-assistenten over deze installatie, bijv. naamgevingsconventies, ruimtes of apparaten met een speciale betekenis of wat niet mag worden aangeraakt. MCP-clients bieden ze aan als de prompt \"installation_notes\" en de resource iobnotes://installation; de gebruiker beslist of hij ze aan een chat toevoegt. Elke gebruiker die verbinding kan maken met de MCP-server kan ze lezen: geen wachtwoorden of andere geheimen.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Maximaal 2000 tekens. Leeg: er wordt niets aangeboden."
+  "Up to 2000 characters. Empty: nothing is offered.": "Maximaal 2000 tekens. Leeg: er wordt niets aangeboden.",
+  "Only reading tools": "Alleen lezende tools",
+  "Tools": "Tools",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Afzonderlijke tools uitschakelen: een tool zonder vinkje wordt niet aangeboden. Grijs: sowieso uitgeschakeld door een optie op het tabblad Rechten of door \"Alleen lezende tools\". Laad na een wijziging de tools opnieuw in je MCP-client.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Alleen de tools aanbieden die lezen, ongeacht wat de opties op het tabblad Rechten toestaan.",
+  "Scripts": "Scripts",
+  "Instances and adapters": "Instanties en adapters",
+  "Files": "Bestanden",
+  "Rooms, functions and devices": "Ruimtes, functies en apparaten",
+  "System and logs": "Systeem en log"
 }

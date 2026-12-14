@@ -51,6 +51,7 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
+    "build:tools": "node tasks.js",
     "test": "mocha",
     "test:package": "mocha test/package.test.ts",
     "test:integration": "mocha test/testAdapter.test.ts",

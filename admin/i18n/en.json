@@ -68,5 +68,14 @@
   "Installation notes": "Installation notes",
   "Notes about this installation": "Notes about this installation",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Up to 2000 characters. Empty: nothing is offered."
+  "Up to 2000 characters. Empty: nothing is offered.": "Up to 2000 characters. Empty: nothing is offered.",
+  "Only reading tools": "Only reading tools",
+  "Tools": "Tools",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Offer only the tools that read, whatever the options in the Permissions tab allow.",
+  "Scripts": "Scripts",
+  "Instances and adapters": "Instances and adapters",
+  "Files": "Files",
+  "Rooms, functions and devices": "Rooms, functions and devices",
+  "System and logs": "System and logs"
 }

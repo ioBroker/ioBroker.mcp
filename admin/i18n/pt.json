@@ -68,5 +68,14 @@
   "Installation notes": "Notas da instalação",
   "Notes about this installation": "Notas sobre esta instalação",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Notas para assistentes de IA sobre esta instalação, por exemplo convenções de nomes, divisões ou dispositivos com um significado especial ou o que não deve ser alterado. Os clientes MCP oferecem-nas como o prompt \"installation_notes\" e o recurso iobnotes://installation; o utilizador decide se as adiciona a um chat. Qualquer utilizador que se possa ligar ao servidor MCP pode lê-las: sem palavras-passe nem outros segredos.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Até 2000 caracteres. Vazio: nada é oferecido."
+  "Up to 2000 characters. Empty: nothing is offered.": "Até 2000 caracteres. Vazio: nada é oferecido.",
+  "Only reading tools": "Apenas ferramentas de leitura",
+  "Tools": "Ferramentas",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Desativar ferramentas individuais: uma ferramenta sem marca não é oferecida. Em cinzento: desativada de qualquer forma por uma opção do separador Permissões ou por \"Apenas ferramentas de leitura\". Depois de alterar, recarregue as ferramentas no cliente MCP.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Oferecer apenas as ferramentas que leem, independentemente do que as opções do separador Permissões permitem.",
+  "Scripts": "Scripts",
+  "Instances and adapters": "Instâncias e adaptadores",
+  "Files": "Arquivos",
+  "Rooms, functions and devices": "Divisões, funções e dispositivos",
+  "System and logs": "Sistema e registo"
 }

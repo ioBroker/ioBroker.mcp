@@ -115,6 +115,14 @@ All options that change the system are **off** by default; turn on only what the
 - **Allow download/upload links** (`transferLinks`): Tools may hand out short-lived links for data that is too large
   for an MCP message, see [Large results and files](#large-results-and-files). Default: **on**.
 
+**Tools tab**
+- **Only reading tools** (`readOnly`): Offer only the tools that read, whatever the options of the Permissions tab
+  allow. A quick way to let a client look without changing anything. Default: **off**.
+- **A switch per tool** (`tools`): Untick a tool to not offer it. The tools are grouped (states and objects, rooms,
+  files, scripts, instances and adapters, system), and each one says what it may do: *reads only*, *changes things*
+  or *can overwrite or delete*. A tool that an option of the Permissions tab or "Only reading tools" turns off anyway
+  is greyed out. Default: all ticked.
+
 **Developers**
 - **Allow installing packages (developers only)** (`allowPackageInstall`): Offer the `install_package` tool, which
   installs an adapter package on an ioBroker host - from npm, GitHub, a URL or a `.tgz` file - the same way as
@@ -398,6 +406,7 @@ tools rather than as subscribable resources.)
 -->
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) New tab "Installation notes": notes about the installation that MCP clients get as the prompt `installation_notes` and the resource `iobnotes://installation` (needs `@iobroker/mcp-server` with ioBroker/mcp-package#37)
+* (@GermanBluefox) New Tools tab: a switch per tool, grouped, with what each tool may do, and "Only reading tools" (needs `@iobroker/mcp-server` with ioBroker/mcp-package#44)
 
 ### 1.10.3 (2026-12-13)
 * (@GermanBluefox) Tool descriptions only describe the tools: no instructions to the model and no curl commands, as the Claude connector directory requires (`@iobroker/mcp-server` 1.11.2)

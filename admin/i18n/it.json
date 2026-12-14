@@ -68,5 +68,14 @@
   "Installation notes": "Note sull'installazione",
   "Notes about this installation": "Note su questa installazione",
   "Notes for AI assistants about this installation, e.g. naming conventions, rooms or devices with a special meaning, or what must not be touched. MCP clients offer them as the prompt \"installation_notes\" and the resource iobnotes://installation; the user decides to add them to a chat. Every user who can connect to the MCP server can read them: no passwords or other secrets.": "Note per gli assistenti IA su questa installazione, ad es. convenzioni di denominazione, stanze o dispositivi con un significato particolare o cosa non deve essere toccato. I client MCP le offrono come prompt \"installation_notes\" e come risorsa iobnotes://installation; l'utente decide se aggiungerle a una chat. Qualsiasi utente che può connettersi al server MCP può leggerle: niente password o altri segreti.",
-  "Up to 2000 characters. Empty: nothing is offered.": "Fino a 2000 caratteri. Vuoto: non viene offerto nulla."
+  "Up to 2000 characters. Empty: nothing is offered.": "Fino a 2000 caratteri. Vuoto: non viene offerto nulla.",
+  "Only reading tools": "Solo strumenti di lettura",
+  "Tools": "Strumenti",
+  "Turn single tools off: a tool without a tick is not offered. Greyed out: turned off anyway by an option in the Permissions tab or by \"Only reading tools\". After changing them, reload the tools in your MCP client.": "Disattivare singoli strumenti: uno strumento senza spunta non viene offerto. In grigio: disattivato comunque da un'opzione della scheda Autorizzazioni o da \"Solo strumenti di lettura\". Dopo una modifica, ricarica gli strumenti nel client MCP.",
+  "Offer only the tools that read, whatever the options in the Permissions tab allow.": "Offri solo gli strumenti che leggono, qualunque cosa consentano le opzioni della scheda Autorizzazioni.",
+  "Scripts": "Script",
+  "Instances and adapters": "Istanze e adattatori",
+  "Files": "File",
+  "Rooms, functions and devices": "Stanze, funzioni e dispositivi",
+  "System and logs": "Sistema e log"
 }
