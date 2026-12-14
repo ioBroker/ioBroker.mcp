@@ -29,7 +29,7 @@ const GROUPS = [
     { key: 'Instances and adapters', pattern: /instance|adapter|package|log_level/ },
     { key: 'Files', pattern: /file|mkdir/ },
     { key: 'Rooms, functions and devices', pattern: /room|function|device|scene/ },
-    { key: 'States and objects', pattern: /state|object|alias|permission|history/ },
+    { key: 'States and objects', pattern: /state|object|alias|permission|history|usages|_id$/ },
     { key: 'System and logs', pattern: /./ },
 ];
 
