@@ -404,7 +404,7 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.11.0 (2026-12-16)
 * (@GermanBluefox) New tab "Installation notes": notes about the installation that MCP clients get as the prompt `installation_notes` and the resource `iobnotes://installation`
 * (@GermanBluefox) New Tools tab: a switch per tool, grouped, with what each tool may do, and "Only reading tools"
 * (@GermanBluefox) New tools of `@iobroker/mcp-server` 1.12.0: `diagnose` finds common problems of the installation, `check_script` checks a script before it is saved (`set_script` checks first), `find_usages` finds where an ID is used and `replace_id` replaces it everywhere; `list_adapter_updates` returns the release notes, the writing tools return what they replaced and refuse stale changes, and `delete_object` tells where the object was still used
@@ -421,9 +421,6 @@ tools rather than as subscribable resources.)
 
 ### 1.10.0 (2026-12-05)
 * (@GermanBluefox) States `info.sessions`, `info.lastRequest` and `info.clients` show open sessions and the last access (`@iobroker/mcp-server` 1.11.0)
-
-### 1.9.6 (2026-12-04)
-* (@GermanBluefox) The used port is reported to js-controller 8, which warns when a port is used twice. As a web extension the adapter uses the port of the web instance, so then nothing is reported
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
