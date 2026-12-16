@@ -1232,6 +1232,28 @@
                     },
                     "default": true
                 },
+                "tools.explain_state": {
+                    "type": "checkbox",
+                    "xs": 12,
+                    "sm": 6,
+                    "md": 4,
+                    "lg": 3,
+                    "label": "Explain a state change",
+                    "help": {
+                        "en": "explain_state · reads only",
+                        "de": "explain_state · liest nur",
+                        "ru": "explain_state · только читает",
+                        "pt": "explain_state · apenas lê",
+                        "nl": "explain_state · leest alleen",
+                        "fr": "explain_state · lecture seule",
+                        "it": "explain_state · solo lettura",
+                        "es": "explain_state · solo lee",
+                        "pl": "explain_state · tylko odczyt",
+                        "uk": "explain_state · лише читає",
+                        "zh-cn": "explain_state · 只读"
+                    },
+                    "default": true
+                },
                 "tools.get_object": {
                     "type": "checkbox",
                     "xs": 12,
@@ -1387,6 +1409,29 @@
                         "pl": "replace_id · może nadpisywać lub usuwać",
                         "uk": "replace_id · може перезаписувати або видаляти",
                         "zh-cn": "replace_id · 可覆盖或删除"
+                    },
+                    "default": true,
+                    "disabled": "data.readOnly || !data.allowObjectChange"
+                },
+                "tools.repair_history": {
+                    "type": "checkbox",
+                    "xs": 12,
+                    "sm": 6,
+                    "md": 4,
+                    "lg": 3,
+                    "label": "Repair the history of a state",
+                    "help": {
+                        "en": "repair_history · can overwrite or delete",
+                        "de": "repair_history · kann überschreiben oder löschen",
+                        "ru": "repair_history · может перезаписывать или удалять",
+                        "pt": "repair_history · pode sobrescrever ou excluir",
+                        "nl": "repair_history · kan overschrijven of verwijderen",
+                        "fr": "repair_history · peut écraser ou supprimer",
+                        "it": "repair_history · può sovrascrivere o eliminare",
+                        "es": "repair_history · puede sobrescribir o eliminar",
+                        "pl": "repair_history · może nadpisywać lub usuwać",
+                        "uk": "repair_history · може перезаписувати або видаляти",
+                        "zh-cn": "repair_history · 可覆盖或删除"
                     },
                     "default": true,
                     "disabled": "data.readOnly || !data.allowObjectChange"
@@ -1600,6 +1645,50 @@
                     },
                     "default": true
                 },
+                "tools.storage_usage": {
+                    "type": "checkbox",
+                    "xs": 12,
+                    "sm": 6,
+                    "md": 4,
+                    "lg": 3,
+                    "label": "Show what fills the databases",
+                    "help": {
+                        "en": "storage_usage · reads only",
+                        "de": "storage_usage · liest nur",
+                        "ru": "storage_usage · только читает",
+                        "pt": "storage_usage · apenas lê",
+                        "nl": "storage_usage · leest alleen",
+                        "fr": "storage_usage · lecture seule",
+                        "it": "storage_usage · solo lettura",
+                        "es": "storage_usage · solo lee",
+                        "pl": "storage_usage · tylko odczyt",
+                        "uk": "storage_usage · лише читає",
+                        "zh-cn": "storage_usage · 只读"
+                    },
+                    "default": true
+                },
+                "tools.list_backups": {
+                    "type": "checkbox",
+                    "xs": 12,
+                    "sm": 6,
+                    "md": 4,
+                    "lg": 3,
+                    "label": "List the backups",
+                    "help": {
+                        "en": "list_backups · reads only",
+                        "de": "list_backups · liest nur",
+                        "ru": "list_backups · только читает",
+                        "pt": "list_backups · apenas lê",
+                        "nl": "list_backups · leest alleen",
+                        "fr": "list_backups · lecture seule",
+                        "it": "list_backups · solo lettura",
+                        "es": "list_backups · solo lee",
+                        "pl": "list_backups · tylko odczyt",
+                        "uk": "list_backups · лише читає",
+                        "zh-cn": "list_backups · 只读"
+                    },
+                    "default": true
+                },
                 "tools.write_log": {
                     "type": "checkbox",
                     "xs": 12,
@@ -1622,6 +1711,29 @@
                     },
                     "default": true,
                     "disabled": "data.readOnly"
+                },
+                "tools.start_backup": {
+                    "type": "checkbox",
+                    "xs": 12,
+                    "sm": 6,
+                    "md": 4,
+                    "lg": 3,
+                    "label": "Start a backup",
+                    "help": {
+                        "en": "start_backup · changes things",
+                        "de": "start_backup · ändert etwas",
+                        "ru": "start_backup · изменяет",
+                        "pt": "start_backup · altera",
+                        "nl": "start_backup · wijzigt",
+                        "fr": "start_backup · modifie",
+                        "it": "start_backup · modifica",
+                        "es": "start_backup · modifica",
+                        "pl": "start_backup · zmienia",
+                        "uk": "start_backup · змінює",
+                        "zh-cn": "start_backup · 会更改"
+                    },
+                    "default": true,
+                    "disabled": "data.readOnly || !data.allowSetState"
                 },
                 "tools.clear_notifications": {
                     "type": "checkbox",
