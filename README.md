@@ -404,6 +404,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported
+
 ### 1.11.0 (2026-12-16)
 * (@GermanBluefox) New tab "Installation notes": notes about the installation that MCP clients get as the prompt `installation_notes` and the resource `iobnotes://installation`
 * (@GermanBluefox) New Tools tab: a switch per tool, grouped, with what each tool may do, and "Only reading tools"

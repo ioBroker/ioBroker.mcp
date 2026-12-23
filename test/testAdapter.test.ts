@@ -341,6 +341,17 @@ tests.integration(path.join(__dirname, '..'), {
                 assert.strictEqual(res.data.object.common.type, 'boolean');
             });
 
+            it('has the folders above the registered OAuth clients', async function () {
+                this.timeout(15000);
+                // @iobroker/webserver stores the clients as `mcp.0.oauth.clients.<client_id>`
+                for (const folder of ['oauth', 'oauth.clients']) {
+                    const id = `${harness.adapterName}.0.${folder}`;
+                    const res = parseToolResult(await client.callTool({ name: 'get_object', arguments: { id } }));
+                    assert.strictEqual(res.ok, true);
+                    assert.strictEqual(res.data.object?.type, 'folder', `${id} is a folder`);
+                }
+            });
+
             it('set_object + set_state + get_states round-trip', async function () {
                 this.timeout(15000);
                 const created = parseToolResult(

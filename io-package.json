@@ -3,6 +3,19 @@
     "name": "mcp",
     "version": "1.11.0",
     "news": {
+      "NEXT": {
+        "en": "Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported",
+        "de": "Behoben: Die Ordner `oauth` und `oauth.clients` über den registrierten OAuth-Clients fehlten, was der Health-Check von admin gemeldet hat",
+        "ru": "Исправлено: отсутствовали папки `oauth` и `oauth.clients` над зарегистрированными клиентами OAuth, о чём сообщала проверка состояния системы в admin",
+        "pt": "Corrigido: faltavam as pastas `oauth` e `oauth.clients` acima dos clientes OAuth registados, o que a verificação do estado do sistema do admin comunicava",
+        "nl": "Opgelost: de mappen `oauth` en `oauth.clients` boven de geregistreerde OAuth-clients ontbraken, wat de statuscontrole van admin meldde",
+        "fr": "Corrigé : les dossiers `oauth` et `oauth.clients` au-dessus des clients OAuth enregistrés manquaient, ce que signalait le contrôle de santé d'admin",
+        "it": "Corretto: mancavano le cartelle `oauth` e `oauth.clients` sopra i client OAuth registrati, come segnalato dal controllo dello stato del sistema di admin",
+        "es": "Corregido: faltaban las carpetas `oauth` y `oauth.clients` encima de los clientes OAuth registrados, lo que notificaba la comprobación de estado de admin",
+        "pl": "Naprawiono: brakowało folderów `oauth` i `oauth.clients` nad zarejestrowanymi klientami OAuth, co zgłaszała kontrola stanu systemu w admin",
+        "uk": "Виправлено: бракувало папок `oauth` і `oauth.clients` над зареєстрованими клієнтами OAuth, про що повідомляла перевірка стану системи в admin",
+        "zh-cn": "已修复：已注册的 OAuth 客户端上层缺少文件夹 `oauth` 和 `oauth.clients`，admin 的健康检查会报告此问题"
+      },
       "1.11.0": {
         "en": "New tab \"Installation notes\": notes about the installation that MCP clients get as the prompt `installation_notes` and the resource `iobnotes://installation`\nNew Tools tab: a switch per tool, grouped, with what each tool may do, and \"Only reading tools\"\nNew tools of `@iobroker/mcp-server` 1.12.0: `diagnose` finds common problems of the installation, `check_script` checks a script before it is saved (`set_script` checks first), `find_usages` finds where an ID is used and `replace_id` replaces it everywhere; `list_adapter_updates` returns the release notes, the writing tools return what they replaced and refuse stale changes, and `delete_object` tells where the object was still used\nNew tools of `@iobroker/mcp-server` 1.13.0: `explain_state` explains why a state changed or did not change, `storage_usage` shows what fills the databases, `list_backups` and `start_backup` list and start the backups of backitup, `repair_history` deletes or shifts stored values of a state in history, sql or influxdb; `diagnose` checks the security of the installation (scope `security`), `get_logs` reads the rotated log files of the previous days (js-controller 8.0.0 or newer) and `install_package` gives a large `.tgz` to the own host by its path; all new tools have a switch in the Tools tab",
         "de": "Neuer Tab „Hinweise zur Installation“: Hinweise zur Installation, die MCP-Clients als Prompt `installation_notes` und als Ressource `iobnotes://installation` bekommen\nNeuer Tab „Tools“: ein Schalter pro Tool, gruppiert, mit dem, was das Tool darf, und „Nur lesende Tools“\nNeue Tools von `@iobroker/mcp-server` 1.12.0: `diagnose` findet häufige Probleme der Installation, `check_script` prüft ein Skript vor dem Speichern (`set_script` prüft zuerst), `find_usages` findet, wo eine ID verwendet wird, und `replace_id` ersetzt sie überall; `list_adapter_updates` liefert die Release Notes, die schreibenden Tools geben zurück, was sie ersetzt haben, und lehnen veraltete Änderungen ab, und `delete_object` sagt, wo das Objekt noch verwendet wurde\nNeue Tools von `@iobroker/mcp-server` 1.13.0: `explain_state` erklärt, warum sich ein State geändert oder nicht geändert hat, `storage_usage` zeigt, was die Datenbanken füllt, `list_backups` und `start_backup` listen und starten die Backups von backitup, `repair_history` löscht oder verschiebt gespeicherte Werte eines States in history, sql oder influxdb; `diagnose` prüft die Sicherheit der Installation (Bereich `security`), `get_logs` liest die rotierten Logdateien der Vortage (js-controller 8.0.0 oder neuer) und `install_package` gibt eine große `.tgz` dem eigenen Host über ihren Pfad; alle neuen Tools haben einen Schalter im Tab „Tools“",
@@ -210,6 +223,34 @@
         "read": true,
         "write": false,
         "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "oauth",
+      "type": "folder",
+      "common": {
+        "name": "OAuth"
+      },
+      "native": {}
+    },
+    {
+      "_id": "oauth.clients",
+      "type": "folder",
+      "common": {
+        "name": {
+          "en": "Registered OAuth clients",
+          "de": "Registrierte OAuth-Clients",
+          "ru": "Зарегистрированные клиенты OAuth",
+          "pt": "Clientes OAuth registados",
+          "nl": "Geregistreerde OAuth-clients",
+          "fr": "Clients OAuth enregistrés",
+          "it": "Client OAuth registrati",
+          "es": "Clientes OAuth registrados",
+          "pl": "Zarejestrowani klienci OAuth",
+          "uk": "Зареєстровані клієнти OAuth",
+          "zh-cn": "已注册的 OAuth 客户端"
+        }
       },
       "native": {}
     }
