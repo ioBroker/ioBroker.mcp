@@ -404,7 +404,7 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### 1.11.1 (2026-12-23)
+### **WORK IN PROGRESS**
 * (@GermanBluefox) Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported
 
 ### 1.11.0 (2026-12-16)
