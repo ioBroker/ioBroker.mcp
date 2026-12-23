@@ -1,9 +1,9 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.11.1",
+    "version": "1.11.2",
     "news": {
-      "NEXT": {
+      "1.11.2": {
         "en": "Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported",
         "de": "Behoben: Die Ordner `oauth` und `oauth.clients` über den registrierten OAuth-Clients fehlten, was der Health-Check von admin gemeldet hat",
         "ru": "Исправлено: отсутствовали папки `oauth` и `oauth.clients` над зарегистрированными клиентами OAuth, о чём сообщала проверка состояния системы в admin",
