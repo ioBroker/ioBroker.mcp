@@ -1,9 +1,9 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.11.0",
+    "version": "1.11.1",
     "news": {
-      "NEXT": {
+      "1.11.1": {
         "en": "Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported",
         "de": "Behoben: Die Ordner `oauth` und `oauth.clients` über den registrierten OAuth-Clients fehlten, was der Health-Check von admin gemeldet hat",
         "ru": "Исправлено: отсутствовали папки `oauth` и `oauth.clients` над зарегистрированными клиентами OAuth, о чём сообщала проверка состояния системы в admin",
@@ -93,19 +93,6 @@
         "pl": "Używany port jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie. Jako rozszerzenie sieciowe adapter korzysta z portu instancji internetowej, więc nic nie jest zgłaszane",
         "uk": "Використовуваний порт повідомляється js-controller 8, який попереджає, коли порт використовується двічі. Як веб-розширення адаптер використовує порт веб-екземпляра, тому нічого не повідомляється",
         "zh-cn": "已使用的端口会报告给 js-controller 8，当一个端口被使用两次时，它会发出警告。作为 Web 扩展，适配器使用 Web 实例的端口，因此不会报告任何内容"
-      },
-      "1.9.5": {
-        "en": "`search_adapter_repository`, `list_adapter_updates` and `upgrade_adapter` without a version work with js-controller 8, which keeps the content of the adapter repositories as files; before they found no adapter there (`@iobroker/mcp-server` 1.10.4)",
-        "de": "`search_adapter_repository`, `list_adapter_updates` und `upgrade_adapter` ohne Version funktionieren mit JS-Controller 8, das den Inhalt der Adapter-Repositorys als Dateien speichert; bevor sie dort keinen Adapter gefunden haben (`@iobroker/mcp-server` 1.10.4)",
-        "ru": "`search_adapter_repository`, `list_adapter_updates` и `upgrade_adapter` без версии работают с js-controller 8, который сохраняет содержимое репозиториев адаптеров в виде файлов; до того, как они там не нашли адаптера (`@iobroker/mcp-server` 1.10.4)",
-        "pt": "`search_adapter_repository`, `list_adapter_updates` e `upgrade_adapter` sem uma versão funcionam com o js-controller 8, que mantém o conteúdo dos repositórios como arquivos; antes não encontravam nenhum adaptador lá (`@iobroker/mcp-server` 1.10.4)",
-        "nl": "`search_adapter_repository`, `list_adapter_updates` en `upgrade_adapter` zonder versie werken met js-controller 8, die de inhoud van de adapterrepositories als bestanden bewaart; voordat ze daar geen adapter vonden (`@iobroker/mcp-server` 1.10.4)",
-        "fr": "`search_adapter_repository`, `list_adapter_updates` et `upgrade_adapter` sans version fonctionnent avec js-controller 8, qui conserve le contenu des dépôts d'adaptateurs sous forme de fichiers, avant qu'ils n'y trouvent aucun adaptateur (`@iobroker/mcp-server` 1.10.4)",
-        "it": "`search_adapter_repository`, `list_adapter_updates` e `upgrade_adapter` senza una versione funzionano con js-controller 8, che conserva il contenuto degli adapter come file; prima non vi trovavano (`@iobroker/mcp-server` 1.10.4)",
-        "es": "`search_adapter_repository`, `list_adapter_updates` y `upgrade_adapter` sin una versión funcionan con js-controller 8, que guarda el contenido de los repositorios del adaptador en forma de archivos; antes no encontraban ningún adaptador allí (`@iobroker/mcp-server` 1.10.4)",
-        "pl": "`search_adapter_repository`, `list_adapter_updates` i `upgrade_adapter` bez wersji współpracują z js-controller 8, który przechowuje zawartość repozytoriów adapterów jako pliki; zanim nie znaleźli tam adaptera (`@iobroker/mcp-server` 1.10.4)",
-        "uk": "`search_adapter_repository`, `list_adapter_updates` і `upgrade_adapter` без версії працюють з js-контролером 8, який зберігає вміст сховищ адаптера у вигляді файлів; до того, як вони не знайшли адаптера там (`@iobroker/mcp-server` 1.10.4)",
-        "zh-cn": "没有版本的 `search_adapter_repository`、`list_adapter_updates` 和 `upgrade_adapter` 适用于 js-controller 8，它将适配器存储库的内容保留为文件；在他们在那里找不到适配器之前（`@iobroker/mcp-server` 1.10.4）"
       }
     },
     "titleLang": {
