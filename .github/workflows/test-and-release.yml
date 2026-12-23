@@ -32,7 +32,7 @@ jobs:
           lint: true
 
   # Runs the adapter tests on all supported node versions, on Linux and Windows.
-  # No macOS: its hosted runners are too scarce, the jobs waited for hours or were cancelled and blocked the releases.
+  # No macOS: its hosted runners are too scarce, the jobs wait long for one or are cancelled, which blocks the releases.
   adapter-tests:
     needs: [check-and-lint]
     if: contains(github.event.head_commit.message, '[skip ci]') == false
