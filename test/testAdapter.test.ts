@@ -978,5 +978,30 @@ tests.integration(path.join(__dirname, '..'), {
                 await stream.body?.cancel().catch(() => {});
             });
         });
+
+        // --- HTTPS without a certificate: the instance must stop instead of running without a server -
+        suite('MCP server (HTTPS without a certificate)', getHarness => {
+            const PORT = 18297;
+
+            it('terminates if neither a certificate nor a collection is available (issue #98)', async function () {
+                this.timeout(60000);
+                const harness = getHarness();
+                await harness.changeAdapterConfig(harness.adapterName, {
+                    native: {
+                        port: PORT,
+                        bind: HOST,
+                        secure: true,
+                        certPublic: '',
+                        certPrivate: '',
+                        certChained: '',
+                        leCollection: true,
+                        auth: false,
+                        defaultUser: 'admin',
+                    },
+                });
+                await assert.rejects(harness.startAdapterAndWait(true), 'the adapter must not start');
+                assert.ok(harness.didAdapterStop(), 'the adapter process has exited');
+            });
+        });
     },
 });

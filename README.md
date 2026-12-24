@@ -162,9 +162,12 @@ there. Empty: nothing is offered.
 
 ### SSL/TLS Configuration
 - **Enable HTTPS**: Enable HTTPS/SSL for secure connections
-- **Public Certificate**: Path to the public certificate file
-- **Private Key**: Path to the private key file
-- **Chained Certificate**: Path to the chained certificate file (optional)
+- **Certificates**: Select the public certificate, the private key and optionally the chained certificate from the
+  certificates stored in Admin -> Settings -> Certificates
+- **Let's Encrypt collection**: Use all collections, only the selected one or none. Default: all collections.
+
+If HTTPS is enabled without a usable certificate (neither a public certificate with its private key nor a Let's Encrypt
+collection), the instance logs an error and stops.
 
 ## Connecting ChatGPT and Claude
 
@@ -404,6 +407,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Fixed: with HTTPS enabled but no usable certificate the instance stayed green without a web server; now it logs an error and stops. The certificates and the Let's Encrypt collection are selected with one common control (#98)
+
 ### 1.11.2 (2026-12-23)
 * (@GermanBluefox) Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported
 

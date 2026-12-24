@@ -1824,41 +1824,11 @@
                     "lg": 4,
                     "xl": 4
                 },
-                "certPublic": {
-                    "type": "certificate",
-                    "label": "Public Certificate",
-                    "certType": "public",
+                "_certs": {
+                    "type": "certificates",
+                    "newLine": true,
                     "hidden": "!data.secure",
-                    "help": "Path to the public certificate file",
-                    "xs": 12,
-                    "sm": 12,
-                    "md": 4,
-                    "lg": 4,
-                    "xl": 4
-                },
-                "certPrivate": {
-                    "type": "certificate",
-                    "label": "Private Key",
-                    "certType": "private",
-                    "hidden": "!data.secure",
-                    "help": "Path to the private key file",
-                    "xs": 12,
-                    "sm": 12,
-                    "md": 4,
-                    "lg": 4,
-                    "xl": 4
-                },
-                "certChained": {
-                    "type": "certificate",
-                    "label": "Chained Certificate",
-                    "certType": "chained",
-                    "hidden": "!data.secure",
-                    "help": "Path to the chained certificate file (optional)",
-                    "xs": 12,
-                    "sm": 12,
-                    "md": 4,
-                    "lg": 4,
-                    "xl": 4
+                    "sm": 12
                 }
             }
         }
