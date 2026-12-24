@@ -84,6 +84,27 @@ class Mcp extends adapter_core_1.Adapter {
         }
         callback();
     }
+    /** Checks if there is a Let's Encrypt collection that `@iobroker/webserver` would use for HTTPS. */
+    async hasLeCollection() {
+        // false: use no collection, ID: use only this collection, otherwise: use all collections
+        const { leCollection } = this.config;
+        if (leCollection === false) {
+            return false;
+        }
+        try {
+            const obj = await this.getForeignObjectAsync('system.certificates');
+            const native = obj?.native;
+            const collections = native?.collections || {};
+            if (leCollection && typeof leCollection === 'string') {
+                return !!collections[leCollection];
+            }
+            return Object.keys(collections).length > 0;
+        }
+        catch (err) {
+            this.log.error(`Cannot read the Let's Encrypt collections: ${err}`);
+            return false;
+        }
+    }
     async initWebServer() {
         this.config.port = parseInt(this.config.port, 10);
         this.webServer.app = (0, express_1.default)();
@@ -92,7 +113,11 @@ class Mcp extends adapter_core_1.Adapter {
         // instance object here instead).
         this.webServer.mcpServer = new mcp_server_1.default(this.webServer.server, this.config, this, null, this.webServer.app);
         if (this.config.port) {
-            if (this.config.secure && !this.config.certificates) {
+            // Without any certificate the WebServer would fall back to plain HTTP
+            if (this.config.secure && !this.config.certificates && !(await this.hasLeCollection())) {
+                this.log.error('HTTPS is enabled, but no usable certificate was found: select a public certificate and ' +
+                    "a private key or a Let's Encrypt collection in the instance settings, or disable HTTPS");
+                this.terminate(adapter_core_1.EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
                 return;
             }
             try {

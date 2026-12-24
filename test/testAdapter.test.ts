@@ -994,12 +994,13 @@ tests.integration(path.join(__dirname, '..'), {
                         certPublic: '',
                         certPrivate: '',
                         certChained: '',
+                        leCollection: true,
                         auth: false,
                         defaultUser: 'admin',
                     },
                 });
                 await assert.rejects(harness.startAdapterAndWait(true), 'the adapter must not start');
-                assert.ok(!harness.isAdapterRunning(), 'the adapter process has exited');
+                assert.ok(harness.didAdapterStop(), 'the adapter process has exited');
             });
         });
     },

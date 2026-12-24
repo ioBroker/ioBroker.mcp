@@ -60,7 +60,7 @@ class Mcp extends Adapter {
         callback();
     }
 
-    /** Checks if there is a Let's Encrypt collection that @iobroker/webserver would use for HTTPS. */
+    /** Checks if there is a Let's Encrypt collection that `@iobroker/webserver` would use for HTTPS. */
     private async hasLeCollection(): Promise<boolean> {
         // false: use no collection, ID: use only this collection, otherwise: use all collections
         const { leCollection } = this.config as { leCollection?: boolean | string };
