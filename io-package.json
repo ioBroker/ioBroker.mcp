@@ -171,6 +171,7 @@
     "certPublic": "",
     "certPrivate": "",
     "certChained": "",
+    "leCollection": true,
     "defaultUser": "admin",
     "webInstance": "",
     "oauth": false,

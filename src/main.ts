@@ -60,6 +60,28 @@ class Mcp extends Adapter {
         callback();
     }
 
+    /** Checks if there is a Let's Encrypt collection that @iobroker/webserver would use for HTTPS. */
+    private async hasLeCollection(): Promise<boolean> {
+        // false: use no collection, ID: use only this collection, otherwise: use all collections
+        const { leCollection } = this.config as { leCollection?: boolean | string };
+        if (leCollection === false) {
+            return false;
+        }
+
+        try {
+            const obj = await this.getForeignObjectAsync('system.certificates');
+            const native = obj?.native as { collections?: Record<string, unknown> } | undefined;
+            const collections = native?.collections || {};
+            if (leCollection && typeof leCollection === 'string') {
+                return !!collections[leCollection];
+            }
+            return Object.keys(collections).length > 0;
+        } catch (err) {
+            this.log.error(`Cannot read the Let's Encrypt collections: ${err}`);
+            return false;
+        }
+    }
+
     async initWebServer(): Promise<void> {
         this.config.port = parseInt(this.config.port as string, 10);
 
@@ -71,7 +93,13 @@ class Mcp extends Adapter {
         this.webServer.mcpServer = new McpServer(this.webServer.server, this.config, this, null, this.webServer.app);
 
         if (this.config.port) {
-            if (this.config.secure && !this.config.certificates) {
+            // Without any certificate the WebServer would fall back to plain HTTP
+            if (this.config.secure && !this.config.certificates && !(await this.hasLeCollection())) {
+                this.log.error(
+                    'HTTPS is enabled, but no usable certificate was found: select a public certificate and ' +
+                        "a private key or a Let's Encrypt collection in the instance settings, or disable HTTPS",
+                );
+                this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
                 return;
             }
 
