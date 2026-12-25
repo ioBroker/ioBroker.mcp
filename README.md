@@ -120,7 +120,7 @@ All options that change the system are **off** by default; turn on only what the
   allow. A quick way to let a client look without changing anything. Default: **off**.
 - **A switch per tool** (`tools`): Untick a tool to not offer it. The tools are grouped (states and objects, rooms,
   files, scripts, instances and adapters, system), and each one says what it may do: *reads only*, *changes things*
-  or *can overwrite or delete*. A tool that an option of the Permissions tab or "Only reading tools" turns off anyway
+  or *can overwrite, delete or stop*. A tool that an option of the Permissions tab or "Only reading tools" turns off anyway
   is greyed out. Default: all ticked.
 
 **Developers**
@@ -410,6 +410,7 @@ tools rather than as subscribable resources.)
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) Fixed: with HTTPS enabled but no usable certificate the instance stayed green without a web server; now it logs an error and stops. The certificates and the Let's Encrypt collection are selected with one common control (#98)
 * (@GermanBluefox) Fixed: the tools `enable_script`, `set_log_level` and `restart_instance` are now declared as destructive (`@iobroker/mcp-server` 1.13.1), so AI clients can ask before they stop or restart something. Reported by Nadav Alkaslassy
+* (@GermanBluefox) The Tools tab marks such tools with "can overwrite, delete or stop"
 
 ### 1.11.2 (2026-12-23)
 * (@GermanBluefox) Fixed: the folders `oauth` and `oauth.clients` above the registered OAuth clients were missing, which the health check of admin reported
