@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.11.2",
+    "version": "1.11.3",
     "news": {
       "1.11.3": {
         "en": "Fixed: with HTTPS enabled but no usable certificate the instance stayed green without a web server; now it logs an error and stops. The certificates and the Let's Encrypt collection are selected with one common control\nFixed: the tools `enable_script`, `set_log_level` and `restart_instance` are now declared as destructive (`@iobroker/mcp-server` 1.13.1), so AI clients can ask before they stop or restart something. Reported by Nadav Alkaslassy\nThe Tools tab marks such tools with \"can overwrite, delete or stop\"",
@@ -93,19 +93,6 @@
         "pl": "Stany `info.sessions`, `info.lastRequest` i `info.clients` pokazują otwarte sesje i ostatni dostęp (`@iobroker/mcp-server` 1.11.0)",
         "uk": "Стани `info.sessions`, `Info.LastRequest` та `info.clients` показують відкриті сеанси та останній доступ (`@iobroker/mcp-server` 1.11.0)",
         "zh-cn": "状态 “info.sessions”、“info.LastRequest” 和 “info.clients” 显示打开的会话和最后一次访问时间（`@iobroker/mcp-server` 1.11.0）"
-      },
-      "1.9.6": {
-        "en": "The used port is reported to js-controller 8, which warns when a port is used twice. As a web extension the adapter uses the port of the web instance, so then nothing is reported",
-        "de": "JS-Controller 8 meldet den benutzten Port, der warnt, wenn er zweimal benutzt wird. Als Web-Extension nutzt der Adapter den Port der Web-Instance, also wird nichts gemeldet",
-        "ru": "Информация об используемом порте передается в js-controller 8, который предупреждает, если порт используется дважды. В качестве веб-расширения адаптер использует порт веб-экземпляра, поэтому в этом случае ничего не сообщается",
-        "pt": "A porta usada é relatada ao js-controller 8, que avisa quando usada duas vezes. Como extensão web, o adaptador usa a porta da instância web, então nada é relatado",
-        "nl": "De gebruikte poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt. Als webextensie gebruikt de adapter de poort van de webinstance, dus dan wordt er niets gerapporteerd",
-        "fr": "Le port utilisé est signalé à js-controller 8, qui avertit en cas de double utilisation. En tant qu'extension Web, l'adaptateur utilise le port de l'instance Web, donc rien n'est signalé",
-        "it": "La porta usata viene segnalata a js-controller 8, che avvisa due volte. Come estensione web l'adattatore usa la porta dell'istanza web, non segnala nulla",
-        "es": "El puerto utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces. Como extensión web, el adaptador usa el puerto de la instancia web y no se informa de nada",
-        "pl": "Używany port jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie. Jako rozszerzenie sieciowe adapter korzysta z portu instancji internetowej, więc nic nie jest zgłaszane",
-        "uk": "Використовуваний порт повідомляється js-controller 8, який попереджає, коли порт використовується двічі. Як веб-розширення адаптер використовує порт веб-екземпляра, тому нічого не повідомляється",
-        "zh-cn": "已使用的端口会报告给 js-controller 8，当一个端口被使用两次时，它会发出警告。作为 Web 扩展，适配器使用 Web 实例的端口，因此不会报告任何内容"
       }
     },
     "titleLang": {
