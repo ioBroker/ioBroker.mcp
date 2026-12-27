@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "mcp",
-    "version": "1.11.3",
+    "version": "1.11.4",
     "news": {
+      "1.11.4": {
+        "en": "Updated `@iobroker/mcp-server` to 1.14.0",
+        "de": "@iobroker /mcp-server auf 1.14.0 aktualisiert",
+        "ru": "Обновлено значение «@iobroker /mcp-server» до версии 1.14.0",
+        "pt": "Atualizou `@iobroker /mcp-server` à 1.14.0",
+        "nl": "`@iobroker /mcp-server` bijgewerkt naar 1.14.0",
+        "fr": "@iobroker /mcp-server a été mis à jour en 1.14.0",
+        "it": "`@iobroker /mcp-server` aggiornato a 1.14.0",
+        "es": "Actuó @iobroker /mcp-server a 1.14.0",
+        "pl": "Zaktualizowano `@iobroker /mcp-server` do wersji 1.14.0",
+        "uk": "Оновлено `@iobroker /mcp-сервер` до 1.14.0",
+        "zh-cn": "将 @iobroker /mcp-server 更新到 1.14.0"
+      },
       "1.11.3": {
         "en": "Fixed: with HTTPS enabled but no usable certificate the instance stayed green without a web server; now it logs an error and stops. The certificates and the Let's Encrypt collection are selected with one common control\nFixed: the tools `enable_script`, `set_log_level` and `restart_instance` are now declared as destructive (`@iobroker/mcp-server` 1.13.1), so AI clients can ask before they stop or restart something. Reported by Nadav Alkaslassy\nThe Tools tab marks such tools with \"can overwrite, delete or stop\"",
         "de": "Behoben: Mit aktiviertem HTTPS, aber ohne brauchbares Zertifikat blieb die Instanz grün, obwohl kein Webserver lief; jetzt schreibt sie einen Fehler ins Log und beendet sich. Die Zertifikate und die Let's-Encrypt-Sammlung werden mit einem gemeinsamen Element ausgewählt\nBehoben: Die Tools `enable_script`, `set_log_level` und `restart_instance` sind jetzt als destruktiv gekennzeichnet (`@iobroker/mcp-server` 1.13.1), damit KI-Clients nachfragen können, bevor sie etwas stoppen oder neu starten. Gemeldet von Nadav Alkaslassy\nDer Tab „Tools“ kennzeichnet solche Tools mit „kann überschreiben, löschen oder stoppen“",
@@ -80,19 +93,6 @@
         "pl": "Naprawiono: port był dwukrotnie wymieniony w używanych zasobach hosta (`@iobroker/webserver` już to zgłasza)",
         "uk": "Виправлено: порт був перелічений двічі у використовуваних ресурсах хоста (`@iobroker/webserver` вже повідомляє про це)",
         "zh-cn": "修复：该端口在主机的已用资源中两次列出（`@iobroker/webserver` 已经报告了该端口）"
-      },
-      "1.10.0": {
-        "en": "States `info.sessions`, `info.lastRequest` and `info.clients` show open sessions and the last access (`@iobroker/mcp-server` 1.11.0)",
-        "de": "Status `info.sessions`, `info.lastRequest` und `info.clients` zeigen offene Sessions und den letzten Zugriff (`@iobroker/mcp-server` 1.11.0)",
-        "ru": "Состояния `info.sessions`, `info.lastRequest` и `info.clients` показывают открытые сеансы и последний доступ (`@iobroker/mcp-server` 1.11.0)",
-        "pt": "Os estados `info.sessions`, `lastRequest` e `info.clients` mostram sessões abertas e o último acesso (`@iobroker/mcp-server` 1.11.0)",
-        "nl": "De statussen `info.sessions`, `Info.lastRequest` en `info.clients` tonen open sessies en de laatste toegang (`@iobroker/mcp-server` 1.11.0)",
-        "fr": "Les états « info.sessions », « info.lastRequest » et « info.clients » indiquent les sessions ouvertes et le dernier accès (`@iobroker/mcp-server` 1.11.0)",
-        "it": "Gli stati info.sessions, info.lastRequest e info.clients mostrano le sessioni aperte e l'ultimo accesso (`@iobroker/mcp-server` 1.11.0)",
-        "es": "Los estados «info.sessions», «info.lastRequest» e «info.clients» muestran las sesiones abiertas y el último acceso (`@iobroker/mcp-server` 1.11.0)",
-        "pl": "Stany `info.sessions`, `info.lastRequest` i `info.clients` pokazują otwarte sesje i ostatni dostęp (`@iobroker/mcp-server` 1.11.0)",
-        "uk": "Стани `info.sessions`, `Info.LastRequest` та `info.clients` показують відкриті сеанси та останній доступ (`@iobroker/mcp-server` 1.11.0)",
-        "zh-cn": "状态 “info.sessions”、“info.LastRequest” 和 “info.clients” 显示打开的会话和最后一次访问时间（`@iobroker/mcp-server` 1.11.0）"
       }
     },
     "titleLang": {
