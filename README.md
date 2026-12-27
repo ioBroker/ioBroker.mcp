@@ -407,6 +407,9 @@ tools rather than as subscribable resources.)
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Updated `@iobroker/mcp-server` to 1.14.0
+
 ### 1.11.3 (2026-12-25)
 * (@GermanBluefox) Fixed: with HTTPS enabled but no usable certificate the instance stayed green without a web server; now it logs an error and stops. The certificates and the Let's Encrypt collection are selected with one common control (#98)
 * (@GermanBluefox) Fixed: the tools `enable_script`, `set_log_level` and `restart_instance` are now declared as destructive (`@iobroker/mcp-server` 1.13.1), so AI clients can ask before they stop or restart something. Reported by Nadav Alkaslassy
