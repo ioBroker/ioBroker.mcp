@@ -433,7 +433,7 @@ tools rather than as subscribable resources.)
 
 MIT License
 
-Copyright (c) 2025-2026 ioBroker <info@iobroker.net>
+Copyright (c) 2025-2027 ioBroker <info@iobroker.net>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
